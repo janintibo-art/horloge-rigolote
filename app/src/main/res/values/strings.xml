@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Horloge Rigolote</string>
+
+    <string name="choose_style">Choisir un style</string>
+    <string name="choose_face_photo">Choisir une image</string>
+    <string name="alarms">Alarmes</string>
+
+    <string name="position_face_hint">Déplacez et zoomez pour placer votre image dans le cercle</string>
+    <string name="pick_photo">Choisir une image</string>
+    <string name="save_face">Enregistrer l\'image</string>
+    <string name="remove_face">Retirer l\'image</string>
+    <string name="face_saved">Image enregistrée</string>
+    <string name="face_removed">Image retirée</string>
+    <string name="pick_first">Choisissez d\'abord une image</string>
+    <string name="preview">Aperçu</string>
+    <string name="darken_image">Assombrir l\'image (lisibilité des aiguilles)</string>
+
+    <string name="no_alarms">Aucune alarme. Touchez + pour en ajouter une.</string>
+    <string name="add_alarm">Ajouter une alarme</string>
+    <string name="new_alarm">Nouvelle alarme</string>
+    <string name="edit_alarm">Modifier l\'alarme</string>
+    <string name="alarm_label_hint">Nom (facultatif)</string>
+    <string name="repeat">Répéter</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="once">Une fois</string>
+    <string name="everyday">Tous les jours</string>
+    <string name="delete">Supprimer</string>
+
+    <string name="d_mon">Lun</string>
+    <string name="d_tue">Mar</string>
+    <string name="d_wed">Mer</string>
+    <string name="d_thu">Jeu</string>
+    <string name="d_fri">Ven</string>
+    <string name="d_sat">Sam</string>
+    <string name="d_sun">Dim</string>
+
+    <string name="alarm_title">Alarme</string>
+    <string name="alarm_channel_name">Alarmes</string>
+    <string name="alarm_channel_desc">Notifications des alarmes de l\'Horloge Rigolote</string>
+    <string name="dismiss">Arrêter</string>
+    <string name="snooze">Reporter (5 min)</string>
+    <string name="exact_alarm_hint">Autorisez les alarmes exactes pour une sonnerie à l\'heure précise</string>
+
+    <string name="widget_config_title">Configurer le widget</string>
+    <string name="add_widget">Ajouter le widget</string>
+    <string name="widget_description">Une horloge rigolote avec l\'image de votre choix</string>
+
+    <string name="choose_image">Image au centre</string>
+    <string name="add_image">Ajouter</string>
+    <string name="image_name_hint">Nom de l\'image (facultatif)</string>
+    <string name="delete_image_title">Supprimer cette image ?</string>
+    <string name="delete_image_message">Elle sera retirée de l\'horloge et des widgets qui l\'utilisent.</string>
+    <string name="none">Aucune</string>
+    <string name="style_label">Style</string>
+    <string name="image_label">Image</string>
+    <string name="manage_images_hint">Ajoutez ou modifiez vos images depuis l\'écran principal.</string>
+    <string name="no_image_yet">Aucune image enregistrée pour le moment.</string>
+</resources>
